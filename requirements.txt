@@ -1,0 +1,5 @@
+numpy<2
+scipy
+sounddevice
+soundfile
+librosa>=0.10.2

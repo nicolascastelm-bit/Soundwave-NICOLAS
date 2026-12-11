@@ -1,0 +1,14 @@
+STUDIO WAVE V1 — prototype Mac
+Installer Python 3.11 depuis python.org (version macOS universelle).
+Dans Terminal, saisir cd suivi d'un espace puis glisser le dossier StudioWave dans Terminal et valider.
+Exécuter bash Installer.command puis bash Lancer.command.
+Pour la séparation IA, exécuter bash Installer_IA.command. Le premier traitement télécharge le modèle Demucs. Plusieurs Go peuvent être nécessaires. La compatibilité des dépendances dépend du Mac.
+Autoriser le microphone dans Réglages système > Confidentialité et sécurité.
+Importer des fichiers, sélectionner une piste, régler les paramètres et cliquer Appliquer.
+Les effets créent des pistes dérivées : mettre l'original en muet pour comparer.
+La correction vocale est expérimentale, hors temps réel, monophonique, sans préservation garantie des formants.
+Le nettoyage atténue le centre stéréo dans l'intervalle choisi, y compris les instruments centrés. Il ne détecte pas automatiquement les tags. Utiliser uniquement sur audio autorisé.
+La séparation IA crée quatre pistes ; mettre la source en muet pour écouter les pistes séparées.
+Enregistrement micro indépendant, sans monitoring ni synchronisation automatique.
+Export WAV/FLAC. Projet NPZ local. Pas de MP3 en export.
+Prototype non testé sur macOS ni sur matériel audio réel.
